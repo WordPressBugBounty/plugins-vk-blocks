@@ -22,5 +22,5 @@
 		'wp-server-side-render',
 		'wp-url'
 	),
-	'version' => 'a0426215e3d56fb844e1'
+	'version' => 'd9c79b7edffcfdb475f4'
 );
