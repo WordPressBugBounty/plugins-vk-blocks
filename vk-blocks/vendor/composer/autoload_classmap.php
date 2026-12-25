@@ -18,6 +18,8 @@ return array(
     'VektorInc\\VK_Component\\VK_Component_Posts' => $vendorDir . '/vektor-inc/vk-component/src/VK_Component_Posts.php',
     'VektorInc\\VK_Font_Awesome_Versions\\VkFontAwesomeVersions' => $vendorDir . '/vektor-inc/font-awesome-versions/src/VkFontAwesomeVersions.php',
     'VektorInc\\VK_Helpers\\VkHelpers' => $vendorDir . '/vektor-inc/vk-helpers/src/VkHelpers.php',
+    'VektorInc\\VK_Swiper\\AssetUrl' => $vendorDir . '/vektor-inc/vk-swiper/src/AssetUrl.php',
+    'VektorInc\\VK_Swiper\\SwiperRegistry' => $vendorDir . '/vektor-inc/vk-swiper/src/SwiperRegistry.php',
     'VektorInc\\VK_Swiper\\VkSwiper' => $vendorDir . '/vektor-inc/vk-swiper/src/VkSwiper.php',
     'VektorInc\\VK_Term_Color\\VkTermColor' => $vendorDir . '/vektor-inc/vk-term-color/src/VkTermColor.php',
 );

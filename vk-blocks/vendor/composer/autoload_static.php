@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInitc67168a58831a2d0fd77e8b07fc42da3
+class ComposerStaticInit5be0d0b22aeab015e5ae8b80e6f205d6
 {
     public static $files = array (
         '1da19160abd5b3e6a79694bf03550dff' => __DIR__ . '/..' . '/vektor-inc/vk-helpers/src/VK_Custom_Html_Control.php',
@@ -79,6 +79,8 @@ class ComposerStaticInitc67168a58831a2d0fd77e8b07fc42da3
         'VektorInc\\VK_Component\\VK_Component_Posts' => __DIR__ . '/..' . '/vektor-inc/vk-component/src/VK_Component_Posts.php',
         'VektorInc\\VK_Font_Awesome_Versions\\VkFontAwesomeVersions' => __DIR__ . '/..' . '/vektor-inc/font-awesome-versions/src/VkFontAwesomeVersions.php',
         'VektorInc\\VK_Helpers\\VkHelpers' => __DIR__ . '/..' . '/vektor-inc/vk-helpers/src/VkHelpers.php',
+        'VektorInc\\VK_Swiper\\AssetUrl' => __DIR__ . '/..' . '/vektor-inc/vk-swiper/src/AssetUrl.php',
+        'VektorInc\\VK_Swiper\\SwiperRegistry' => __DIR__ . '/..' . '/vektor-inc/vk-swiper/src/SwiperRegistry.php',
         'VektorInc\\VK_Swiper\\VkSwiper' => __DIR__ . '/..' . '/vektor-inc/vk-swiper/src/VkSwiper.php',
         'VektorInc\\VK_Term_Color\\VkTermColor' => __DIR__ . '/..' . '/vektor-inc/vk-term-color/src/VkTermColor.php',
     );
@@ -86,9 +88,9 @@ class ComposerStaticInitc67168a58831a2d0fd77e8b07fc42da3
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInitc67168a58831a2d0fd77e8b07fc42da3::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInitc67168a58831a2d0fd77e8b07fc42da3::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInitc67168a58831a2d0fd77e8b07fc42da3::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit5be0d0b22aeab015e5ae8b80e6f205d6::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit5be0d0b22aeab015e5ae8b80e6f205d6::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit5be0d0b22aeab015e5ae8b80e6f205d6::$classMap;
 
         }, null, ClassLoader::class);
     }

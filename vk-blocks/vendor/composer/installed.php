@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'vektor/vk-blocks-pro',
-        'pretty_version' => '1.133.1',
-        'version' => '1.133.1.0',
-        'reference' => '04c6a1b121221ae2119e6a99cb7d0f2c7d3d6579',
+        'pretty_version' => '1.134.1',
+        'version' => '1.134.1.0',
+        'reference' => 'a9a59e6bd30dd984c73c2417d676bbf0b5611f5c',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -85,9 +85,9 @@
             'dev_requirement' => false,
         ),
         'vektor-inc/vk-swiper' => array(
-            'pretty_version' => '0.4.1',
-            'version' => '0.4.1.0',
-            'reference' => '47273ce2c13edb2a729a686c264e22a75866f7c6',
+            'pretty_version' => '0.5.0',
+            'version' => '0.5.0.0',
+            'reference' => 'a14a0aace01c3014061248849971e3c7f58e719d',
             'type' => 'library',
             'install_path' => __DIR__ . '/../vektor-inc/vk-swiper',
             'aliases' => array(),
@@ -103,9 +103,9 @@
             'dev_requirement' => false,
         ),
         'vektor/vk-blocks-pro' => array(
-            'pretty_version' => '1.133.1',
-            'version' => '1.133.1.0',
-            'reference' => '04c6a1b121221ae2119e6a99cb7d0f2c7d3d6579',
+            'pretty_version' => '1.134.1',
+            'version' => '1.134.1.0',
+            'reference' => 'a9a59e6bd30dd984c73c2417d676bbf0b5611f5c',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

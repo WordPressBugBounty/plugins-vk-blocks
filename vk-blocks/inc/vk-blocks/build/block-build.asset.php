@@ -4,6 +4,7 @@
 		'react',
 		'react-jsx-runtime',
 		'regenerator-runtime',
+		'wp-a11y',
 		'wp-api-fetch',
 		'wp-block-editor',
 		'wp-blocks',
@@ -22,5 +23,5 @@
 		'wp-server-side-render',
 		'wp-url'
 	),
-	'version' => '4fc08f0d70daa2a79e5f'
+	'version' => 'ce0053ff820c767d0384'
 );
