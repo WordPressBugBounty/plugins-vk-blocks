@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'vektor/vk-blocks-pro',
-        'pretty_version' => '1.135.0',
-        'version' => '1.135.0.0',
-        'reference' => 'c64b7722f988bb2fc1d11e1baf1249891b1e0c38',
+        'pretty_version' => '1.135.1',
+        'version' => '1.135.1.0',
+        'reference' => '1287f2feea59ac735098be7664c8615b5ed909da',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -103,9 +103,9 @@
             'dev_requirement' => false,
         ),
         'vektor/vk-blocks-pro' => array(
-            'pretty_version' => '1.135.0',
-            'version' => '1.135.0.0',
-            'reference' => 'c64b7722f988bb2fc1d11e1baf1249891b1e0c38',
+            'pretty_version' => '1.135.1',
+            'version' => '1.135.1.0',
+            'reference' => '1287f2feea59ac735098be7664c8615b5ed909da',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
